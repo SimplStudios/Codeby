@@ -1,11 +1,25 @@
-<div align="center">
+# Codeby by SimplStudios
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A community HTML hub by **SimplStudios** ([simplstudios.vercel.app](https://simplstudios.vercel.app)) where creators can upload, preview, inspect, remix, and share HTML, CSS, and JavaScript creations.
 
-  <h1>Built with AI Studio</h2>
+- **Frontend (Cloudflare Pages):** `https://codeby.pages.dev`
+- **API Worker (Cloudflare Workers):** `https://codeby.simplstudios.workers.dev`
+- **Contact:** `simplstudios@protonmail.com`
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Local Development
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+```bash
+npm install
+npm run dev
+```
 
-</div>
+Copy `.env.example` to `.env` and configure `TURSO_DATABASE_URL`, `TURSO_AUTH_TOKEN`, and `ADMIN_PASSWORD` as needed.
+
+## Cloudflare Deployment
+
+- **Pages (Frontend):** Run `npm run build` and deploy `dist/`. Requests from `codeby.pages.dev` route automatically to `https://codeby.simplstudios.workers.dev`.
+- **Worker (Backend):** Deploy `worker.js` to `codeby.simplstudios.workers.dev` and configure `TURSO_AUTH_TOKEN` and `ADMIN_PASSWORD` (either in Worker **Settings -> Variables and Secrets** or the placeholders at the top of `worker.js`).
+
+---
+
+© 2026 **SimplStudios**. All rights reserved.
